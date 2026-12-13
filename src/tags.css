@@ -1,0 +1,4 @@
+.tag-select{height:30px;border:1px solid #e1e5ec;border-radius:7px;background:#fff;padding:0 8px;font:11px 'DM Sans',sans-serif;color:#4a566a;outline:0}
+.tag-qty{width:58px;height:30px;border:1px solid #e1e5ec;border-radius:7px;padding:0 8px;font:11px 'DM Sans',sans-serif;color:#4a566a;outline:0}
+.tag-qty:focus,.tag-select:focus{border-color:#6e94e8;box-shadow:0 0 0 3px #3267d514}
+.form-grid select{height:38px;border:1px solid #dfe4ec;border-radius:7px;padding:0 10px;font:12px 'DM Sans',sans-serif;outline:none;color:#273348;background:#fff}.form-grid select:focus{border-color:#6e94e8;box-shadow:0 0 0 3px #3267d514}

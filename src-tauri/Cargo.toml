@@ -1,0 +1,15 @@
+[package]
+name = "cenowki-manager"
+version = "0.1.0"
+description = "Aplikacja do zarządzania produktami i cenówkami"
+authors = ["Cenówki Manager"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]
